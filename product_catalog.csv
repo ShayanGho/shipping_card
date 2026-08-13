@@ -1,0 +1,5 @@
+sku,name,price_cents,taxable,weight_grams
+SKU1,Tent,20000,true,5000
+SKU2,Sleeping Bag,10000,true,3000
+SKU3,Flashlight,3000,true,500
+SKU4,Water Bottle,150,false,400
